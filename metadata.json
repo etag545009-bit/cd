@@ -1,0 +1,6 @@
+{
+  "name": "Crop Doctor",
+  "description": "Personal agriculture knowledge and experiment library for crop diseases, treatments, and observation logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

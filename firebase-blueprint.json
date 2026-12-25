@@ -1,0 +1,21 @@
+{
+  "entities": {
+    "Record": {
+      "path": "users/{userId}/records/{recordId}",
+      "fields": {
+        "id": { "type": "string" },
+        "userId": { "type": "string" },
+        "cropName": { "type": "string" },
+        "diseaseName": { "type": "string" },
+        "title": { "type": "string" },
+        "description": { "type": "string" },
+        "results": { "type": "string" },
+        "cloudImageUrls": { "type": "array" },
+        "createdAt": { "type": "timestamp" },
+        "updatedAt": { "type": "timestamp" },
+        "syncStatus": { "type": "string" },
+        "isDeleted": { "type": "boolean" }
+      }
+    }
+  }
+}
